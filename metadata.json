@@ -1,0 +1,6 @@
+{
+  "name": "BlendAI Studio",
+  "description": "Blender-styled text-to-3D workspace for interior layouts, fantasy character sculpts, and cloud renders featuring interactive viewports and an animated render companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
